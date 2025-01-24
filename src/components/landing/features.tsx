@@ -25,7 +25,7 @@ const features = [
 
 export function Features() {
     return (
-        <div className="py-32 bg-ibelick scroll-mt-44" id="features">
+        <div className="py-10 md:py-32 bg-ibelick scroll-mt-44" id="features">
             <div className="max-w-7xl mx-auto px-8">
                 <div className="text-center">
                     <h2 className="text-base text-blue-600 font-semibold tracking-wide uppercase">Características</h2>

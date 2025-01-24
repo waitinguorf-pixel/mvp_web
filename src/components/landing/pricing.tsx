@@ -59,11 +59,12 @@ const tiers = [
 ]
 
 export function Pricing() {
+
     const [isYearly, setIsYearly] = useState(false)
 
     return (
-        <section className="py-32 bg-ibelick -scroll-mt-5" id="pricing">
-            <div className="px-4">
+        <section className="py-10 md:py-32 bg-ibelick -scroll-mt-5" id="pricing">
+            <div className="px-5">
                 <div className="flex flex-col items-center space-y-4 text-center">
                     <div className="space-y-2">
                         <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">Elige el plan que funcione 🛒 para ti.</h2>
@@ -81,7 +82,7 @@ export function Pricing() {
                         </Label>
                     </div>
                 </div>
-                <div className="mx-auto grid max-w-screen-2xl gap-14 pt-8 md:grid-cols-4 px-10">
+                <div className="mx-auto grid max-w-screen-2xl gap-14 pt-8 lg:grid-cols-4 md:grid-cols-2 grid-cols-1">
                     {tiers.map((tier, index) => (
                         <motion.div
                             key={tier.name}
@@ -89,7 +90,7 @@ export function Pricing() {
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.3, delay: index * 0.1 }}
                             className={cn(
-                                "relative flex flex-col rounded-2xl border bg-white p-6 shadow-lg hover:shadow-slate-300",
+                                "relative flex flex-col rounded-2xl border bg-white p-6 shadow-lg hover:shadow-slate-300 mx-10 md:mx-0",
                                 tier.isPopular && "border-blue-600 shadow-blue-200",
                             )}
                         >

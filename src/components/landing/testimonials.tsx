@@ -9,10 +9,9 @@ export function Testimonials() {
 
     return (
         <section
-            className="py-12 bg-ibelick overflow-hidden md:py-20 lg:py-24"
+            className="py-12 bg-ibelick overflow-hidden md:py-20 lg:py-24 px-5 md:px-0"
             id="testimonials"
         >
-
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <motion.div
                     ref={ref}

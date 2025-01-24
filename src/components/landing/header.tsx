@@ -5,12 +5,12 @@ export function Header() {
     return (
         <header className="sticky top-0 z-50 bg-white shadow-[0_2px_4px_rgba(0,149,255,0.1)]">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="flex justify-between items-center py-6 md:justify-start md:space-x-10">
+                <div className="flex justify-center items-center py-4 md:justify-start md:space-x-10">
                     <div className="flex justify-start lg:w-0 lg:flex-1">
                         <a href="/">
                             <span className="sr-only">DriveHub</span>
                             <img
-                                className="object-cover w-36 transition-transform hover:scale-105"
+                                className="object-cover w-36 transition-transform hover:scale-105 mx-auto"
                                 src={Logo}
                                 alt="DriveHub"
                             />
