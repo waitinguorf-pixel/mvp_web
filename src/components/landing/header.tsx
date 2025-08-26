@@ -1,7 +1,9 @@
 import { Button } from "@/components/ui/button"
 import Logo from "@/assets/images/logo.png"
+import { Link } from "react-router"
 
 export function Header() {
+
     return (
         <header className="sticky top-0 z-50 bg-white shadow-[0_2px_4px_rgba(0,149,255,0.1)]">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -35,10 +37,10 @@ export function Header() {
                             variant="outline"
                             className="ml-8 whitespace-nowrap border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white transition-colors"
                         >
-                            Iniciar sesión
+                            <Link to="/login">Iniciar sesión</Link>
                         </Button>
                         <Button className="ml-8 whitespace-nowrap bg-blue-600 hover:bg-blue-700 transition-colors">
-                            Registrarse
+                            <Link to="/onboard">Registrarse</Link>
                         </Button>
                     </div>
                 </div>

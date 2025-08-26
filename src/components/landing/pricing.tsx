@@ -7,56 +7,8 @@ import { Label } from "@/components/ui/label"
 import { cn } from "@/lib/utils"
 import { useState } from "react"
 import { calculateSavings } from "@/lib/general"
-
-const tiers = [
-    {
-        name: "Gratis",
-        icon: "/src/assets/free-tier.png",
-        priceMonthly: 0,
-        priceYearly: 0,
-        description: "Héchale un vistazo a lo que tenemos para tí",
-        features: ["1 sede", "Hasta 5 alumnos activos al mes", "Gestión de horarios básica", "Soporte por email"],
-    },
-    {
-        name: "Básico",
-        icon: "/src/assets/starter-tier.png",
-        priceMonthly: 89,
-        priceYearly: 910,
-        description: "Ideal para pequeñas escuelas de manejo",
-        features: ["1 sede", "Hasta 15 alumnos activos al mes", "Gestión de horarios básica", "Soporte por email"],
-    },
-    {
-        name: "Profesional",
-        icon: "/src/assets/basic-tier.png",
-        priceMonthly: 139,
-        priceYearly: 1250,
-        isPopular: true,
-        description: "Perfecto para escuelas en crecimiento",
-        features: [
-            "Múltiples sedes",
-            "Hasta 40 alumnos activos al mes",
-            "Gestión de horarios avanzada",
-            "Recordatorios SMS",
-            "Soporte prioritario",
-        ],
-    },
-    {
-        name: "Empresarial",
-        icon: "/src/assets/premium-tier.png",
-        priceMonthly: 269,
-        priceYearly: 2250,
-        description: "Para grandes escuelas con necesidades avanzadas",
-        features: [
-            "Múltiples sedes",
-            "Alumnos ilimitados",
-            "Gestión de horarios avanzada",
-            "Recordatorios SMS",
-            "Mensajes masivos",
-            "Reportes y dashboard",
-            "Soporte 24/7",
-        ],
-    },
-]
+import { tiers_plans } from "@/lib/hard-data"
+import { Link } from "react-router"
 
 export function Pricing() {
 
@@ -83,7 +35,7 @@ export function Pricing() {
                     </div>
                 </div>
                 <div className="mx-auto grid max-w-screen-2xl gap-14 pt-8 lg:grid-cols-4 md:grid-cols-2 grid-cols-1">
-                    {tiers.map((tier, index) => (
+                    {tiers_plans.map((tier, index) => (
                         <motion.div
                             key={tier.name}
                             initial={{ opacity: 0, y: 50 }}
@@ -127,7 +79,7 @@ export function Pricing() {
                                     </div>
                                 </div>
                                 <Button className={cn("w-full", tier.isPopular ? "bg-blue-600 hover:bg-blue-700" : "")}>
-                                    Comenzar ahora
+                                    <Link to="/onboard">Comenzar ahora</Link>
                                 </Button>
                                 <ul className="space-y-3 mx-auto">
                                     {tier.features.map((feature) => (

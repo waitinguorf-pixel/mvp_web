@@ -1,13 +1,16 @@
-import { LandingPage } from "@/pages/LandingPage"
+import { LandingPage } from "@/pages/LandingPage";
+import { BrowserRouter, Route, Routes } from "react-router";
+import { OnboardingPage } from "@/pages/OnboardingPage";
 
-
-function App() {
+export function App() {
 
   return (
-    <>
-     <LandingPage/>
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/onboard" element={<OnboardingPage />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
-export default App
