@@ -48,3 +48,4 @@ export default tseslint.config({
   },
 })
 ```
+Nueva línea
